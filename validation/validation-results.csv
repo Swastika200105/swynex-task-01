@@ -1,0 +1,4 @@
+﻿test_id,check,expected,observed,status,evidence
+T01,Row reconciliation & gross sales,raw=525 duplicates=25 quarantined=17 accepted=483 gross_sales=699180.0,raw=525 duplicates=25 quarantined=17 accepted=483 gross_sales=699180.0,PASS,clean_transactions.py CLI output on retail-sales-raw.csv
+T02,Empty input handling,raw=0 duplicates=0 quarantined=0 accepted=0,raw=0 duplicates=0 quarantined=0 accepted=0,PASS,Live empty-CSV check via clean_transactions()
+T03,Quality log reason breakdown,duplicates=25 quarantined=17 (invalid_date=9 missing_unit_price=7 both=1),exact_duplicate_keep_first=25 invalid_date=9 missing_unit_price=7 invalid_date;missing_unit_price=1,PASS,quality-log.csv value_counts() check (42 total rows)
