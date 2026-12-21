@@ -1,4 +1,3 @@
-@'
 # Task 01: Clean Transaction Records (Swynex Technologies Internship)
 
 ## Overview
